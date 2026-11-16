@@ -333,7 +333,7 @@
       "Urvi",
       "Garam Masala"
     ],
-    "Aloo Matar Keema": [
+    "Aloo Mattar Keema": [
       "Goat Keema",
       "Onions",
       "Tomatoes",
@@ -343,6 +343,16 @@
       "Turmeric Powder",
       "Potatoes",
       "Peas"
+    ],
+    "Shimla Mirch Keema": [
+      "Goat Keema",
+      "Onions",
+      "Tomatoes",
+      "Ginger Garlic Paste",
+      "Salt",
+      "Red Chilli Powder",
+      "Turmeric Powder",
+      "Green Bell Pepper"
     ],
     "Keema Biryani": [
       "Goat Keema",
@@ -554,6 +564,26 @@
       "Food Color",
       "Jaifal Powder",
       "Javatri Powder"
+    ],
+    "Karelay Keema":[
+      "Onions",
+      "Tomatoes",
+      "Ginger Garlic Paste",
+      "Goat Keema",
+      "Red Chilli Powder",
+      "Turmeric Powder",
+      "Salt",
+      "Karelay (Bitter Melon)"
+    ],
+    "White Chanay Gosht":[      
+      "Onions",
+      "Tomatoes",
+      "Ginger Garlic Paste",
+      "Salt",
+      "Red Chilli Powder",
+      "Turmeric Powder",
+      "Goat",
+      "Chickpeas"
     ]
   },
   "Vegetable": {
@@ -601,6 +631,16 @@
       "Peas",
       "Rice"
     ],
+    "Kabuli Chana Pulao":[
+      "Onions",
+      "Tomatoes",
+      "Salt",
+      "Red Chilli Powder",
+      "Cumin Powder",
+      "Ginger Garlic Paste",
+      "Chickpeas",
+      "Rice"
+    ],
     "Achari Aalu":[
       "Potatoes",
       "Tomatoes",
@@ -645,6 +685,19 @@
       "Baking Soda",
       "Green Chillies",
       "Cumin Powder",
+      "Coriander Leaves"
+    ],
+    "Aalu Mattar Gajjar":[
+      "Peas",
+      "Potatoes",
+      "Carrots",
+      "Onions",
+      "Tomatoes",
+      "Turmeric Powder",
+      "Cumin Powder",
+      "Salt",
+      "Garam Masala",
+      "Green Chillies",
       "Coriander Leaves"
     ]
   },
